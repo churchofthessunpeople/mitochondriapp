@@ -127,16 +127,16 @@ Plain instructions for each practice, paraphrased from Dr. Jack Kruse's forum po
   1. Get red and infrared from sunrise and daylight first; with hours of daily sun, a panel is unnecessary.
   2. In the tropics, skip light devices and use the sun.
   3. Firelight is another natural infrared-rich source.
-  4. Don't rely on single-wavelength devices, or on red and near-infrared alone. Keep morning UV-A and midday UV-B in the same day: he calls isolated red/NIR "pressing the gas pedal with no brakes."
+  4. Don't rely on single-wavelength devices, or on red and near-infrared alone. Keep morning UV-A and midday UV-B in the same day: he calls isolated red/NIR "pressing the gas pedal with no brakes." Infrared taken behind glass or in deep shade is not a substitute for open sun.
   5. If you use a panel: 660 and 850 nm, 30 minutes a day before exercise (see pin-first-order). Use red light in the morning; afternoon sessions do little. If the device can pulse, set it to 40 Hz.
   6. At high latitude (around 48°N and above): red/NIR daily, above all in winter, then maximize morning UV-A and midday UV-B through the summer — he treats morning red/IR as rehydrating melanin that blue light and weak winter sun dry out.
   7. If you're deuterium-loaded, rebuild with red and near-infrared before leaning on UV.
   8. Targeted uses: 670 nm on the chest and sternum for a strained voice; 670 nm rather than blue light when trying to bring blood sugar down.
   9. Where sun is scarce, a daily infrared sauna dome can fill in; watch children closely for overheating, and prefer tropical sun where possible.
 - **equipment:** optional 660/850 nm panel
-- **cautions:** Fix grounding and your local field first; infrared can't make up for them. He treats NIR as a low-friction lubricant for the mitochondrial proton wave, not the sole driver of the ATP motor — still need sun geometry, UV-B by day, and a cold dark night. Don't combine methylene blue with 670/830 nm light unless you are grounded and away from wireless and blue light. Prefer unpolarized sunlight over artificial red for molecular photorepair — in his model man-made sources are polarized and secondary to the sun for that job.
+- **cautions:** Fix grounding and your local field first; infrared can't make up for them. He treats NIR as a low-friction lubricant for the mitochondrial proton wave, not the sole driver of the ATP motor — still need sun geometry, UV-B by day, and a cold dark night. Don't combine methylene blue with 670/830 nm light unless you are grounded and away from wireless and blue light. Prefer unpolarized sunlight over artificial red for molecular photorepair — in his model man-made sources are polarized and secondary to the sun for that job. Go easy on red light when you are run down: he says red and near-infrared aimed at mitochondria that are short of fuel can do harm.
 - **why:** red-nir-light
-- **sources:** [382384](https://forum.jackkruse.com/posts/382384/), [381470](https://forum.jackkruse.com/posts/381470/), [381022](https://forum.jackkruse.com/posts/381022/), [374624](https://forum.jackkruse.com/posts/374624/), [388032](https://forum.jackkruse.com/posts/388032/)
+- **sources:** [382384](https://forum.jackkruse.com/posts/382384/), [388147](https://forum.jackkruse.com/posts/388147/), [381022](https://forum.jackkruse.com/posts/381022/), [374624](https://forum.jackkruse.com/posts/374624/), [388032](https://forum.jackkruse.com/posts/388032/)
 
 
 ### Grounded sun in pregnancy
@@ -281,13 +281,13 @@ Plain instructions for each practice, paraphrased from Dr. Jack Kruse's forum po
   5. Avoid year-round fructose and never use corn syrup (beet sugar is the lesser harm); in the tropics, also skip local cane sugar and corn products.
   6. Don't use protein as a main fuel: no daily protein powder, and no carnivore diet in the tropics. Anywhere else, an all-meat diet only fits an outdoor, high-UV, grounded life on a steady day–night rhythm; don't run it year-round indoors under artificial light. Let latitude, season and your light decide the fuel.
   7. As you shift to burning animal fat, notice whether your breathing and mental clarity change.
-  8. If a keto flu won't lift, look at your light and magnetic environment, and do deep cold before changing diet further.
+  8. If a keto flu won't lift, look at your light and magnetic environment, and do deep cold before changing diet further. Adapting to keto or all-meat eating, he says, takes full-spectrum light and good grounding first.
   9. Get potassium from greens cooked in fat — beet greens, Swiss chard or spinach with lard, tallow, ghee or butter — plus avocado and salted macadamias or walnuts. Don't rely on potatoes, sweet potatoes or coconut water for it. Keep spinach moderate (no daily raw spinach smoothies) and get iron from red meat.
   10. A model plan for the tropics: Pacific seafood, grass-fed tallow, local lard and butter as the main fuel.
 - **equipment:** none
 - **cautions:** No diet fixes a location or light problem: "you can't out-eat a broken light environment." Do not treat zero-carb dogma as universal — biophysical CO₂ quiet zones still matter in his framing. His Leptin Rx is a reset for a broken body clock, not a diet; the diet he uses is the seasonal Epi-Paleo one.
 - **why:** food-substrate-isotopes, adipose-capacitor
-- **sources:** [387058](https://forum.jackkruse.com/posts/387058/), [383944](https://forum.jackkruse.com/posts/383944/), [382681](https://forum.jackkruse.com/posts/382681/), [387985](https://forum.jackkruse.com/posts/387985/), [387993](https://forum.jackkruse.com/posts/387993/)
+- **sources:** [387058](https://forum.jackkruse.com/posts/387058/), [383944](https://forum.jackkruse.com/posts/383944/), [388570](https://forum.jackkruse.com/posts/388570/), [387985](https://forum.jackkruse.com/posts/387985/), [387993](https://forum.jackkruse.com/posts/387993/)
 
 ### Eat food from your own zip code
 - **id:** zip-code-food
@@ -385,7 +385,7 @@ Plain instructions for each practice, paraphrased from Dr. Jack Kruse's forum po
   8. Avoid places with aurorae, clusters of sick people, dying birds, bees or fish, or surges of old diseases (such as flea-borne typhus in Los Angeles County).
   9. Reject smart houses and live on the ground floor.
   10. Judge all factors together. Don't pick a place for low wireless alone, and don't let mitigation gear talk you into staying somewhere bad.
-  11. Places to rule out: California (he cites roughly +11° to +13° east declination off the agonic — Malibu ~+13° — enough, in his model, to tip Complexes I–III into a Marcus inversion while UV-B stays too weak to rebuild membrane water), Tennessee, Kansas, deserts (Arizona and South Texas included), Texas and Louisiana more broadly (Gulf decline / SAA pressure; he rejects NOAA's claim that the Lake Charles agonic offsets the risk), northern tech hubs, Colorado, Hawaii (Kīlauea / Pacific field-distress framing), Minnesota, Mexico, the UK, Germany, Portugal and the Azores, continental China and Mongolia, Belgium and Canada; also Australia, New Zealand and the rest of the Southern Hemisphere, Puerto Rico, the Bahamas and Peru. Florida, the Yucatán and coastal Louisiana rate poorly, and the US east of the Rockies is at risk — he now says the East Coast's vertical field is pulling the land as far west as the Mississippi into decline, counts St. Louis with Illinois across the river, and reads the latest Swarm maps as showing Texas with far more vertical than horizontal field (New York ~−14° declination is a far-declination example); the Pacific Northwest is the only US option (weigh its offshore volcanic risk). In Asia, look at the Philippines or pinned parts of Japan, or the Hong Kong region if you can accept its crowding. Melbourne and Johannesburg are further examples of deeply unpinned declination zones to leave.
+  11. Places to rule out: California (he cites roughly +11° to +13° east declination off the agonic — Malibu ~+13° — enough, in his model, to tip Complexes I–III into a Marcus inversion while UV-B stays too weak to rebuild membrane water), Tennessee, Kansas, deserts (Arizona and South Texas included), Texas and Louisiana more broadly (Gulf decline / SAA pressure; he rejects NOAA's claim that the Lake Charles agonic offsets the risk), northern tech hubs, Colorado, Hawaii (Kīlauea / Pacific field-distress framing), Minnesota, Mexico, the UK, Germany, Portugal and the Azores, continental China and Mongolia, Belgium and Canada; also Australia, New Zealand and the rest of the Southern Hemisphere, Puerto Rico, the Bahamas and Peru. Florida, the Yucatán and coastal Louisiana rate poorly, and the US east of the Rockies is at risk — he now says the East Coast's vertical field is pulling the land as far west as the Mississippi into decline, counts St. Louis with Illinois across the river, and reads the latest Swarm maps as showing Texas with far more vertical than horizontal field (New York ~−14° declination is a far-declination example); the Pacific Northwest is the only US option (weigh its offshore volcanic risk). In Asia, look at the Philippines or pinned parts of Japan, or the Hong Kong region if you can accept its crowding. Melbourne and Johannesburg are further examples of deeply unpinned declination zones to leave. He now calls all of South America a no-go apart from Patagonia.
   12. Preferred volcanic / horizontal-field sanctuaries he names: El Salvador's volcanic front (el-salvador-guide), Vanuatu as an oceanic oasis that mimics El Salvador's geogenic advantages (useful if you are near New Zealand), and Zimbabwe's Great Dyke mafic shield if you stay in SAA-edge Africa — site strictly on dense high-resistance intrusions, not low-lying wet agricultural basins. Prefer tropical, humidity-buffered, horizontally pinned ground over high-latitude intensity alone.
   13. If you must remain in Queensland, Australia: he still does not call the state magnetically "safe" on a pure horizontal baseline; leave the wet coastal strip (Sunshine Coast–Brisbane–Gold Coast) and anchor on dry basaltic hinterland such as the Atherton Tableland or Main Range / Lamington volcanics, then run aggressive morning cryo, DDW at 25–50 ppm, and a Faraday–Zeeman sleep build (sleep-space, ground-floor-living) — mitigation, not a green light for the continent.
   14. Move a sick child living at high latitude (around 55°N) somewhere both on an agonic line and at low latitude. Move before starting a family, not after.
@@ -396,7 +396,7 @@ Plain instructions for each practice, paraphrased from Dr. Jack Kruse's forum po
 - **equipment:** World Magnetic Model and Swarm maps; beeswax candles
 - **cautions:** Your maternal haplogroup (ancestral lineage) sets how much declination you tolerate; for African L lineages 2–4° can matter, and he treats even a few degrees off the agonic as enough to skew Complexes I–III. Agonic lines move with the poles, so recheck — he ties field-line geometry to mitochondrial junction geometry and membrane voltage. Match lineage to circuit: pale / uncoupled northern haplotypes evolved for strong field and low UV struggle under equatorial sun without a melanin shield unless they acclimate (four-phase-sun-day); coupled tropical lineages at high latitude lack the winter "internal light" machinery and need strong sun seasons, pinning, or relocation — not oral vitamin D as the fix. Northern lineages historically "outsourced" spin filtering to strong vertical fields after dropping melanin; sun without a stable magnetic forge is incomplete in his model. Grounding alone inside the SAA or any declining ZIP is not a thrive fix.
 - **why:** choosing-a-location, haplogroup-zipcode
-- **sources:** [387397](https://forum.jackkruse.com/posts/387397/), [387411](https://forum.jackkruse.com/posts/387411/), [387385](https://forum.jackkruse.com/posts/387385/), [387653](https://forum.jackkruse.com/posts/387653/), [387960](https://forum.jackkruse.com/posts/387960/)
+- **sources:** [388713](https://forum.jackkruse.com/posts/388713/), [387411](https://forum.jackkruse.com/posts/387411/), [387385](https://forum.jackkruse.com/posts/387385/), [387653](https://forum.jackkruse.com/posts/387653/), [387960](https://forum.jackkruse.com/posts/387960/)
 
 ### El Salvador specifics
 - **id:** el-salvador-guide
@@ -490,10 +490,11 @@ Plain instructions for each practice, paraphrased from Dr. Jack Kruse's forum po
   8. Don't install a smart house.
   9. Leave the area when wildfire smoke is heavy.
   10. Skip vibration plates; he rates their RF output worse than a CPAP machine's.
+  11. Don't live close to an airport or radar site; he counts their pulsed radio traffic among the densest sources of field noise.
 - **equipment:** optional meter or professional assessment
 - **cautions:** Artificial blue light plus wireless noise is especially costly for high-flux / uncoupled northern lineages, who in his model process oxygen fast enough that scrambled fields tilt signaling toward damaging superoxide — strip bedroom and work nnEMF first.
 - **why:** reduce-nnemf-block
-- **sources:** [378843](https://forum.jackkruse.com/posts/378843/), [380083](https://forum.jackkruse.com/posts/380083/), [382925](https://forum.jackkruse.com/posts/382925/), [374581](https://forum.jackkruse.com/posts/374581/), [384183](https://forum.jackkruse.com/posts/384183/)
+- **sources:** [378843](https://forum.jackkruse.com/posts/378843/), [380083](https://forum.jackkruse.com/posts/380083/), [382925](https://forum.jackkruse.com/posts/382925/), [374581](https://forum.jackkruse.com/posts/374581/), [388514](https://forum.jackkruse.com/posts/388514/)
 
 ### Low-EMF, daylit work space
 - **id:** work-space
@@ -517,7 +518,7 @@ Plain instructions for each practice, paraphrased from Dr. Jack Kruse's forum po
 - **summary:** Align the bed along the north–south geomagnetic axis, head to the north.
 - **steps:**
   1. Find magnetic north with a compass.
-  2. Turn the bed so its long axis runs north–south, head at the north end, and give it a full 8-hour night.
+  2. Turn the bed so its long axis runs north–south, head at the north end, and give it a full 8-hour night. In the Southern Hemisphere he points the head south instead.
   3. Recheck the direction now and then; the magnetic axis is moving.
   4. Add a grounded sheet and a dark, wireless-free room (sleep-space).
 - **equipment:** compass
@@ -661,7 +662,7 @@ Plain instructions for each practice, paraphrased from Dr. Jack Kruse's forum po
 - **steps:**
   1. If you're new to it, add cold gradually, at sunrise or after sunset, keeping it a couple of hours apart from your last meal; not everyone needs it.
   2. Simplest daily option: each morning, 60–180 seconds of cold water on bare skin, cold enough that you want to get out but still safe (about 14 °C/57 °F) — a cold shower or plunge, or, if your heart is healthy, face dunking or an ice pack on face and neck. Northern lineages (such as H) at high latitude: a morning cold-water splash.
-  3. Use whole-body cold in winter, at high latitude, and wherever sun is poor or the field weak or skewed. Northern lineages (H, J, T, U, K) living in high-UV or high-radiation zones should be strict about it. In steep-inclination or southern-latitude declined ZIPs (for example Queensland hinterland mitigation), use aggressive morning cryo-compression — ice slurry / ultra-cold ice bath — to narrow semiconductor band gaps from within.
+  3. Use whole-body cold in winter, at high latitude, and wherever sun is poor or the field weak or skewed. Northern lineages (H, J, T, U, K) living in high-UV or high-radiation zones should be strict about it. In steep-inclination or southern-latitude declined ZIPs (for example Queensland hinterland mitigation), use aggressive morning cryo-compression — ice slurry / ultra-cold ice bath — to narrow semiconductor band gaps from within. His figures for this: about 3–7 °C (38–45 °F) for 10–20 minutes, done inside the morning sun window.
   4. Do deep cold before attempting diet changes, and use plenty of cold and grounding while losing fat.
   5. In the tropics, swimming in natural water counts, and so does free-diving in cold water (natural-water-swimming).
   6. At dawn, don't let cold compete with light: feet in the surf, body in the air.
@@ -706,13 +707,13 @@ Plain instructions for each practice, paraphrased from Dr. Jack Kruse's forum po
   5. Don't go straight from screens into a workout.
   6. Don't spend years running ungrounded in rubber-soled shoes.
   7. Keep intensity moderate; don't overtrain. Don't shred large fat stores until light, grounding and arterial melanin can hold the released deuterium.
-  8. Don't assume hard competitive exercise protects you, and don't make building muscle a goal in old age. He calls heavy training done indoors, out of the sun or in a place with a declining field "a toxin," and points to elite endurance athletes as the warning.
+  8. Don't assume hard competitive exercise protects you, and don't make building muscle a goal in old age. He calls heavy training done indoors, out of the sun or in a place with a declining field "a toxin," and points to elite endurance athletes as the warning. With age, he says, the body is meant to shed some muscle and take more of its energy from sun on skin and eyes.
   9. If you must use a gym, choose one with open doors or windows, go at quiet hours, carry a portable CO₂ monitor, and get fresh air afterwards.
   10. Through the day, walk and talk outdoors in daylight rather than sitting for long stretches, silent, under artificial light.
 - **equipment:** none (optional portable CO₂ monitor)
 - **cautions:** Exercise, and compression machines like Vasper, can do harm when you are deuterium-loaded or unpinned; pin first (pin-first-order), and de-frag before training if you're lattice-locked. Don't push to your limit in a weak field without grounding. On GLP-1 drugs, even moderate exercise acts like overtraining.
 - **why:** morning-movement
-- **sources:** [382120](https://forum.jackkruse.com/posts/382120/), [379737](https://forum.jackkruse.com/posts/379737/), [379738](https://forum.jackkruse.com/posts/379738/), [377231](https://forum.jackkruse.com/posts/377231/), [387551](https://forum.jackkruse.com/posts/387551/)
+- **sources:** [382120](https://forum.jackkruse.com/posts/382120/), [379737](https://forum.jackkruse.com/posts/379737/), [388108](https://forum.jackkruse.com/posts/388108/), [377231](https://forum.jackkruse.com/posts/377231/), [387551](https://forum.jackkruse.com/posts/387551/)
 
 ### Home TENS / vagus protocol
 - **id:** tens-vagus
@@ -858,7 +859,8 @@ Plain instructions for each practice, paraphrased from Dr. Jack Kruse's forum po
   1. Stop mouth breathing: lips closed, breathing through the nose day and night; tape the mouth at night.
   2. Practice alternate-nostril breathing.
   3. Add breath holds and track your breath-hold (BOLT) score.
-  4. Mouth-breathing children (dark circles under the eyes are a sign): start with carbonated water, retrain nose breathing with the tongue resting on the palate, and give mastic gum.
+  4. A daily 20-minute nose-only session: about a minute of faster breathing, then roughly 19 minutes slowed to no more than 3 breaths a minute. He cites a 2026 imaging trial where this changed the brain's memory region within two weeks and mouth breathing did not.
+  5. Mouth-breathing children (dark circles under the eyes are a sign): start with carbonated water, retrain nose breathing with the tongue resting on the palate, and give mastic gum.
 - **equipment:** none
 - **cautions:** Chronic congestion and a lost sun-sneeze reflex are early warning signs. Think twice about septum surgery.
 - **why:** nasal-nitric-oxide
@@ -960,7 +962,7 @@ Plain instructions for each practice, paraphrased from Dr. Jack Kruse's forum po
 - **group:** other
 - **summary:** Track heart-rate variability (HRV — the beat-to-beat variation in heart timing), above all in deep sleep, plus a few simple markers and a daily journal.
 - **steps:**
-  1. Track HRV during deep sleep as your main progress gauge; flexible, rising HRV is the goal.
+  1. Track HRV during deep sleep as your main progress gauge; flexible, rising HRV is the goal. He rates HRV above any blood test; taken in the sun while grounded, it should rise.
   2. Treat rigid, flat HRV as a warning sign of lattice lock; chronic congestion and a lost sun-sneeze reflex are others.
   3. Check HRV if you have muscle twitching.
   4. Keep a daily journal of your routine and symptoms, and reread it after 1–3 months and again after 12 months.
@@ -973,7 +975,7 @@ Plain instructions for each practice, paraphrased from Dr. Jack Kruse's forum po
 - **equipment:** HRV monitor; optional thermography
 - **cautions:** During a field decline he treats Horvath epigenetic clocks, saliva telomere tests, deuterium breath tests and anti-aging peptides such as Epitalon as distorted — the nucleus, in his model, is blind to mitochondrial timing packets. Don't rely on HRV alone while exercising in a declining zone.
 - **why:** lattice-lock, field-proxies
-- **sources:** [379956](https://forum.jackkruse.com/posts/379956/), [385645](https://forum.jackkruse.com/posts/385645/), [378843](https://forum.jackkruse.com/posts/378843/), [379916](https://forum.jackkruse.com/posts/379916/), [374517](https://forum.jackkruse.com/posts/374517/)
+- **sources:** [379956](https://forum.jackkruse.com/posts/379956/), [385645](https://forum.jackkruse.com/posts/385645/), [388367](https://forum.jackkruse.com/posts/388367/), [379916](https://forum.jackkruse.com/posts/379916/), [374517](https://forum.jackkruse.com/posts/374517/)
 
 ### Moon-cycle routine ("Phase 4")
 - **id:** moon-cycle-routine
@@ -1257,6 +1259,7 @@ Plain instructions for each practice, paraphrased from Dr. Jack Kruse's forum po
   9. Women with anorgasmia: he suggests a vibrating jade egg paired with barefoot grounding, plus sunlight.
   10. Protect maternal fat stores rather than crash-dieting toward thinness; he ties women's body fat under ~18–22% to failed CCO/DDW capacity and fertility risk (coherent-dry-fast).
   11. He also mentions a clinician-given intravenous 3% saline 3–5 days before a period to help shed deuterium (see iv-fluids-acute-collapse).
+  12. Guard the light and field signals he ties to fertility: no sunglasses, sunscreen or heavy makeup outdoors, fewer screens and LED-lit evenings, and less time in steel-shielded, low-field buildings or near constant EMF noise. He reads a 2026 tubulin study as showing cell-division machinery needs a steady Earth-strength field.
 - **equipment:** ice packs; grounded sheet; DDW
 - **cautions:** Don't rely on biochemical fixes or the fertility clinic's framing alone. Skip influencer sauna heat protocols while trying to conceive; prefer cold thermogenesis (cold-thermogenesis).
 - **why:** fertility-cycles-voltage

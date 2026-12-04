@@ -1,6 +1,6 @@
 # Research — Dr. Jack Kruse forum index
 
-Source material for the app's display of Kruse's own theories, built from his posts on forum.jackkruse.com (Mar 11 – Nov 14, 2026).
+Source material for the app's display of Kruse's own theories, built from his posts on forum.jackkruse.com (Mar 11 – Dec 4, 2026).
 
 ## Docs
 - `protocols.md` — app source. Practical protocols (id, pillar, `app: ready|hold`, summary, steps, equipment, his cautions, `why` article ids, 2–5 forum post links). Paraphrased only; no critiques.
@@ -19,7 +19,7 @@ The repo is public, so `inconsistencies.md`, `daily-protocol.md`, `notes/`, `rew
 | Range | Posts | Files |
 |---|---|---|
 | Pilot (selected threads) | 126 | `kruse-pilot-threads.json` |
-| Nov 7 – Nov 14, 2026 | 156 | `kruse-dec-posts.json`, `dec-batch-1..4.md` |
+| Nov 7 – Dec 4, 2026 | 407 | `kruse-dec-posts.json`, `dec-batch-1..8.md` |
 | Oct 11 – Nov 7, 2026 | 421 | `kruse-nov-posts.json`, `nov-batch-1..11.md` |
 | Sep 11 – Oct 10, 2026 | 273 | `kruse-month-posts.json`, `month-batch-1..5.md` |
 | Aug 11 – Sep 10, 2026 | 430 | `kruse-aug-posts.json`, `aug-batch-1..10.md` |
@@ -30,10 +30,10 @@ The repo is public, so `inconsistencies.md`, `daily-protocol.md`, `notes/`, `rew
 | Mar 11 – Apr 10, 2026 | 779 | `kruse-mar-posts.json`, `mar-batch-1..20.md` |
 | Thread openers Jun 11 – Sep 10 (missed earlier) | 50 | `kruse-thread-starters.json`, `starters-batch-1..2.md` |
 
-4,506 unique posts in total (the May, April and March counts include 26, 30 and 36 thread-opening posts; Nov adds 421; the Nov 7–14 pull adds 156, starting after post 387530). JSON files are arrays of threads with `posts: [{id, date, url, text}]`.
+4,757 unique posts in total (the May, April and March counts include 26, 30 and 36 thread-opening posts; Nov adds 421; the Nov 7 – Dec 4 pulls add 156 and 251, starting after posts 387530 and 388100). JSON files are arrays of threads with `posts: [{id, date, url, text}]`.
 
 ## Notes (`notes/`)
-Per-batch reader notes (teachings, protocols, contradictions, slips): `group-1..4` (pilot), `dec-1..4` (Nov 7–14), `month-1..5`, `nov-1..11`, `aug-1..10`, `jul-1..8`, `jun-1..3`, `may-1..12`, `starters-1..2`, `apr-1..16`, `mar-1..20`.
+Per-batch reader notes (teachings, protocols, contradictions, slips): `group-1..4` (pilot), `dec-1..8` (Nov 7 – Dec 4), `month-1..5`, `nov-1..11`, `aug-1..10`, `jul-1..8`, `jun-1..3`, `may-1..12`, `starters-1..2`, `apr-1..16`, `mar-1..20`.
 
 ## Archive (`archive/`)
 The old long-form index (`kruse-teachings.md`, `kruse-teachings-details.md`, `kruse-references.md`), kept for reference; superseded by the three docs above.
@@ -57,4 +57,4 @@ Pipeline: fetch while logged in via REST (`wp-json/wp/v2/posts?per_page=100&page
 4. Merge the notes into the three docs (later statements win over earlier ones). For large months, split the notes by destination (article section, protocols, contradictions) and merge each section separately, then reassemble `articles.md`. Articles follow one shape: key points, a plain opening claim, mechanism one idea per paragraph (`####` subheadings for long ones), then what he says to do. New material is worked into that flow within the word budget, not appended; settings and cautions that don't fit an article belong in its protocol. New terms go in the glossary. Then `npm run content:build` (budget, key points, disease terms) and a node check confirm every cited post id exists in `raw/`, ids are unique, `why`/`protocols` links agree, source caps hold, no critique wording, and no 10-word run is copied from a post.
 
 ## Next pass
-Forward, one month at a time: Nov 15 – Dec 10, 2026 (forum; last post pulled is 388100, Nov 14). Extend `kruse-dec-posts.json` and the `dec-` batches rather than starting a new set. Watch for the replacement for the beeswax candle test ("Decentralized Physics #13", see C85) before changing that protocol. Not yet folded into articles from Nov 7–14: the lattice-lock cascade numbers and the copper–water hydrogen-bond thread (see C83). Optional: fold remaining Nov theory into `articles.md` / `inconsistencies.md`; blog already has `blog-12378` noted. Backward pulls stop at Mar 11, 2026; new posts reflect his current view and replace older material within the budget. `daily-protocol.md` stays personal and is not updated from this pass.
+Forward: Dec 5, 2026 onward (forum; last post pulled is 389293, Dec 4). The member search caps at 200 results, so for older ranges use the date-bounded search (`c[older_than]`). Posts over about 4,200 characters in `dec-batch-5..8` were read in part for the notes. Not yet folded into public text from Nov 15 – Dec 4: the Casimir cushion across structured water (388420), cold quieting thermal spin noise (389059), light-set carbohydrate tolerance (388644), the body-fat range (388226), Yucatán out and the Maldives "solid" (388436, 388423), and Gulf oysters as a field proxy (388450); the articles they belong to are at their source and word limits. Extend `kruse-dec-posts.json` and the `dec-` batches rather than starting a new set. Watch for the replacement for the beeswax candle test ("Decentralized Physics #13", see C85) before changing that protocol. Not yet folded into articles from Nov 7–14: the lattice-lock cascade numbers and the copper–water hydrogen-bond thread (see C83). Optional: fold remaining Nov theory into `articles.md` / `inconsistencies.md`; blog is noted through `blog-12507` (Nov 29, 2026). Backward pulls stop at Mar 11, 2026; new posts reflect his current view and replace older material within the budget. `daily-protocol.md` stays personal and is not updated from this pass.
